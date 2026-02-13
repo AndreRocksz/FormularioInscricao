@@ -1,0 +1,79 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Fundo da página */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f2f4f7;
+}
+
+/* Área principal */
+main{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+/* Formulário estilo card */
+form{
+    width: 400px;
+    margin-top: 60px;
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Título */
+h2{
+    text-align: center;
+    margin-top: 40px;
+    color: #333;
+}
+
+/* Labels */
+label{
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+    color: #555;
+}
+
+/* Inputs */
+input{
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    transition: 0.2s;
+    font-size: 14px;
+}
+
+/* Efeito foco */
+input:focus{
+    border-color: #007bff;
+    outline: none;
+}
+
+/* Botão */
+button{
+    width: 100%;
+    padding: 10px;
+    margin-top: 20px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* Hover botão */
+button:hover{
+    background: #0056b3;
+}
